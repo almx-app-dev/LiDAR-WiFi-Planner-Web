@@ -1293,3 +1293,37 @@ html[data-theme="dark"] .footer {
     font-size: 12px;
   }
 }
+
+/* App Store links: header pill, hero button and footer link. Their labels are translated by store.js. */
+.navlinks a.store-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 14px;
+  color: #061312;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-radius: 999px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.navlinks a.store-pill:hover {
+  color: #061312;
+  text-decoration: none;
+}
+
+.hero-actions {
+  margin: 0;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 18px;
+}
+
+.footer .store-link {
+  font-weight: 700;
+}

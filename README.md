@@ -23,6 +23,7 @@ This is a small static GitHub Pages site with no build step. Page text and trans
 - `privacy.html` — privacy policy
 - `terms.html` — terms of use
 - `site.js` — localized content and language routing for the support and legal pages
+- `store.js` — translated labels for the App Store links, the website-statistics notice on the privacy page, and the Cloudflare Web Analytics loader (no cookies; skipped for Do Not Track, Global Privacy Control and local previews)
 - `styles.css` — shared styling (light/dark, glass cards, layout)
 - `assets/` — background artwork
 
