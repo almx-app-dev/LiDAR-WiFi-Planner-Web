@@ -300,6 +300,8 @@ const select = document.getElementById("languageSelect");
 const themeSelect = document.getElementById("themeSelect");
 
 function preferredLanguage() {
+  // A language named by the address comes first (address.js, 2026-11-04).
+  if (explicitLanguage) return explicitLanguage;
   const stored = localStorage.getItem("siteLanguage");
   if (stored && translations[stored]) return stored;
 
@@ -378,6 +380,7 @@ function applyLanguage(lang) {
       else node.removeAttribute("aria-current");
     });
     document.getElementById("content").innerHTML = renderPage(pageData);
+    updateLanguageAddress(lang, pageData.summary);
         select.value = lang;
         themeSelect.value = preferredTheme();
         localStorage.setItem("siteLanguage", lang);
@@ -385,7 +388,10 @@ function applyLanguage(lang) {
   }, 80);
 }
 
-select.addEventListener("change", (event) => applyLanguage(event.target.value));
+select.addEventListener("change", (event) => {
+  pickLanguage(event.target.value);
+  applyLanguage(event.target.value);
+});
 themeSelect.addEventListener("change", (event) => applyTheme(event.target.value));
 applyTheme(preferredTheme());
 applyLanguage(preferredLanguage());

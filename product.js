@@ -253,6 +253,8 @@ const select = document.getElementById("languageSelect");
 const themeSelect = document.getElementById("themeSelect");
 
 function preferredLanguage() {
+  // A language named by the address comes first (address.js, 2026-11-04).
+  if (explicitLanguage) return explicitLanguage;
   const stored = localStorage.getItem("siteLanguage");
   if (stored && common[stored]) return stored;
   const languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
@@ -307,12 +309,16 @@ function render(lang) {
   const features = data.features.map(([title, text]) => `<div class="feature-pill"><strong>${title}</strong><span>${text}</span></div>`).join("");
   const steps = data.steps.map(([kicker, title, text, bullets, type]) => `<article class="guide-step card"><div class="step-copy"><span class="step-kicker">${kicker}</span><h2>${title}</h2><p>${text}</p><ul class="step-list">${bullets.map((item) => `<li>${item}</li>`).join("")}</ul></div>${mock(type)}</article>`).join("");
   document.getElementById("content").innerHTML = `<div class="feature-strip">${features}</div><div class="product-flow">${steps}</div><div class="note-card"><strong>${data.noteTitle}</strong><p>${data.note}</p></div>`;
+  updateLanguageAddress(lang, c.summary);
   select.value = lang;
   themeSelect.value = preferredTheme();
   localStorage.setItem("siteLanguage", lang);
 }
 
-select.addEventListener("change", (event) => render(event.target.value));
+select.addEventListener("change", (event) => {
+  pickLanguage(event.target.value);
+  render(event.target.value);
+});
 themeSelect.addEventListener("change", (event) => applyTheme(event.target.value));
 applyTheme(preferredTheme());
 render(preferredLanguage());

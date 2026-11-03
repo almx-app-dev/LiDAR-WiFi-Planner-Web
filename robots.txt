@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lidar-wifi-planner.almx.cc/sitemap.xml
