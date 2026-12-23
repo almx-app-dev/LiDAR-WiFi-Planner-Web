@@ -1,53 +1,753 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lidar-wifi-planner.almx.cc/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hant/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hans/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ja/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ko/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/de/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/fr/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/es/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/it/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/pt-BR/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hant/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hans/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ja/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ko/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/de/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/fr/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/es/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/it/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/pt-BR/product.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hant/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hans/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ja/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ko/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/de/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/fr/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/es/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/it/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/pt-BR/support.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ja/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ko/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/de/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/fr/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/es/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/it/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ja/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/ko/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/de/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/fr/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/es/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/it/terms.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://lidar-wifi-planner.almx.cc/pt-BR/terms.html</loc><lastmod>2026-12-23</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hant/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hans/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ja/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ko/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/de/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/es/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/it/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/pt-BR/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hant/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hans/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ja/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ko/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/de/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/fr/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/es/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/it/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/pt-BR/product.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/product.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/product.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/product.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/product.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/product.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/product.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/product.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/product.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hant/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hans/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ja/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ko/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/de/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/fr/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/es/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/it/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/pt-BR/support.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/support.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/support.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ja/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ko/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/de/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/fr/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/es/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/it/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ja/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/ko/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/de/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/fr/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/es/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/it/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
+  <url>
+    <loc>https://lidar-wifi-planner.almx.cc/pt-BR/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lidar-wifi-planner.almx.cc/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://lidar-wifi-planner.almx.cc/zh-Hant/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lidar-wifi-planner.almx.cc/zh-Hans/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lidar-wifi-planner.almx.cc/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lidar-wifi-planner.almx.cc/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lidar-wifi-planner.almx.cc/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lidar-wifi-planner.almx.cc/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lidar-wifi-planner.almx.cc/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lidar-wifi-planner.almx.cc/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lidar-wifi-planner.almx.cc/pt-BR/terms.html"/>
+  </url>
 </urlset>
