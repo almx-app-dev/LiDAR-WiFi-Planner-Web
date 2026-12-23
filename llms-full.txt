@@ -1,0 +1,187 @@
+# LiDAR WiFi Planner
+
+> LiDAR WiFi Planner is a Wi-Fi site survey app for iPhone, iPad and Mac, made for home users, network installers and IT teams. It scans a room with LiDAR to draw a floor plan, measures network quality at the spots where you stand, and turns the results into a heat map and a PDF report. It can also simulate access point positions before you install anything.
+
+Developer: ALMX. App Store: https://apps.apple.com/app/id6780439542. Contact: app-dev@almx.cc.
+
+## Key features
+
+- LiDAR floor plans: scan once, then reuse the plan for every survey.
+- Multi-point survey: download speed, latency, jitter, packet loss and a combined score from the same test.
+- Heat maps with adjustable pass and fail thresholds.
+- Simulation of several access points, mesh nodes or repeaters on 2.4, 5 and 6 GHz, in 2D and 3D.
+- Coverage advisor and before/after comparison.
+- A4 PDF inspection reports, CSV data, and floor plans as PNG, JPEG, TIFF, SVG or DXF.
+- Network tools: multi-host ping, MAC vendor lookup, subnet calculator and Bonjour discovery.
+
+## Measured results and predicted results
+
+The app keeps what it measures on site apart from what it calculates.
+
+| Result | Type | How it is made |
+| --- | --- | --- |
+| Floor plan | Measured | Scanned with the LiDAR sensor of an iPhone or iPad through Apple RoomPlan, then saved for reuse. |
+| Survey heat map | Measured, with estimates between points | You stand at a spot, tap it on the plan and run a test. Each point records download speed, latency, jitter and packet loss. From 3 points on, the app fills in the area between them. |
+| SNR and associated AP | Read from your controller | Available only with a supported Aruba controller that you are authorized to use. |
+| Simulation heat map and 3D view | Predicted | Calculated from the access points you place, free-space path loss and wall loss. The 3D view also includes reflections and same-channel contention. No on-site test is involved. |
+
+## Supported devices and requirements
+
+| Device | System | What you can do |
+| --- | --- | --- |
+| iPhone or iPad with LiDAR (iPhone Pro models from iPhone 12 Pro, iPad Pro from 2020) | iOS 17 or iPadOS 17, or later | Everything, including room scanning |
+| iPhone or iPad without LiDAR | iOS 17 or iPadOS 17, or later | Everything except room scanning. Use the sample plan, or restore plans from an iCloud backup. |
+| Mac | macOS 14 or later | Survey, simulation and reports. Plans scanned on iPhone or iPad arrive through iCloud backup and restore. |
+| Wi-Fi controller (optional) | Aruba Instant (Virtual Controller), or Aruba Mobility Controller with ArubaOS 8 | Read-only client and access point data, including SNR. The controller's REST API must be reachable. |
+
+## Limits to know about
+
+- iOS does not let apps read Wi-Fi signal strength (RSSI). Standard surveys use speed, latency, jitter and packet loss instead.
+- Results also depend on the internet line, the test server, network load and the device. Use them as planning guidance.
+- Simulated coverage is an estimate. Confirm it with a survey after installation.
+- The app is an independent product and is not affiliated with or endorsed by Aruba or HPE.
+
+## Pricing
+
+| Plan | Floor plans | Price (US App Store) |
+| --- | --- | --- |
+| Free | 1 | $0 |
+| 3 Floor Plans | Up to 3 | $1.99 per year |
+| 10 Floor Plans | Up to 10 | $9.99 per year |
+| Unlimited | Unlimited | $99.99 per year |
+
+Plans differ in how many floor plans you can manage. Prices vary by country; the App Store shows the current price.
+
+## When it fits
+
+- Finding weak spots at home and checking a mesh system.
+- Planning Wi-Fi for an office, a shop or a clinic.
+- Handing over an installation with a PDF report.
+- Comparing coverage before and after moving an access point.
+
+## Frequently asked questions
+
+### Do I need a device with LiDAR?
+
+Only for scanning a room. Without LiDAR you can use the sample plan or restore plans from an iCloud backup, then survey, simulate and create reports.
+
+### Does the app show Wi-Fi signal strength in dBm?
+
+Not from a standard survey, because iOS does not give apps the RSSI. A standard survey shows speed, latency, jitter and packet loss. With a supported Aruba controller, the app can show the SNR that the controller reports. The simulation shows predicted signal strength.
+
+### Is the heat map measured or simulated?
+
+There are two separate heat maps. The survey heat map comes from tests at the points where you stood, with the area between them estimated. The simulation heat map is calculated from the positions of the access points.
+
+### Which Wi-Fi equipment does it work with?
+
+The standard survey works with any brand of router or access point, because it tests the connection itself. Controller data is available for Aruba Instant and for Aruba Mobility Controller with ArubaOS 8.
+
+### Can the app change my controller settings?
+
+No. All controller features are read-only.
+
+### Where is my data stored?
+
+Floor plans and measurements stay on your device unless you export them, share them or back them up to your own iCloud.
+
+## Product guide
+
+Source: https://lidar-wifi-planner.almx.cc/product.html
+
+### Scan or load a floor plan
+
+Start with a saved room base. The Floor Plan tab supports RoomPlan scanning, samples, multiple plans, alignment, 3D preview, and 2D export.
+
+- Tap Scan floor plan to start.
+- After scanning, the plan is saved so you do not need to rescan.
+- Use Align / Rotate 90° to straighten walls.
+
+### Stand on-site and tap your location
+
+The core site survey flow is simple: stand at a real spot, tap the matching point on the plan, then start the test.
+
+- Each point records download, latency, jitter, loss, and score.
+- At least 3 points produce an interpolated heatmap.
+- Points can be re-tested, cleared, or exported as CSV.
+
+### Switch metrics without re-measuring
+
+One measurement stores several metrics, so you can diagnose speed, stability, and quality from the same data.
+
+- Download shows throughput.
+- Latency / Jitter / Loss show stability.
+- Score is combined; SNR requires controller data.
+
+### Simulate AP or repeater placement
+
+The Simulation tab lets you place multiple APs and estimates coverage using FSPL plus wall loss before changing hardware.
+
+- Tap to add APs and drag to move them.
+- 5 GHz is the default to reveal wall-loss differences.
+- Clear APs and try another layout.
+
+### Use controller-assisted readings
+
+With an Aruba Instant controller, the app can read real SNR, associated AP, band, and channel for better accuracy.
+
+- Enter controller host, account, and password.
+- A successful test enables the advanced survey badge.
+- The Controller tab also shows AP, client, RF, and roaming details.
+
+### What the Controller tab shows
+
+The Controller tab is more than a connection check. It turns controller-only network readings into a hub: local client details first, then AP, client, and RF tools from the controller's perspective.
+
+- Local connection: SNR, associated AP, band, channel, and IP.
+- Overview: AP count, client count, SSIDs, and channel status.
+- Feature entries: Clients, Roaming, AP load balancing, Trend history, Controller Config, Application visibility, Channels & RF, Controller status, and Discovered services.
+
+### Create reports and export data
+
+After measuring points, generate a client-ready report or export floor plans and raw survey data for analysis.
+
+- At least 3 points can produce a heatmap report.
+- Export PNG / SVG / DXF floor plans.
+- Reports, CSV, and images are shared only when you choose.
+
+### What the report builder looks like
+
+The report builder lets you choose base map, metrics, legends, verdicts, and visual theme. It is not a screenshot dump; it rebuilds an A4 handoff report from survey data.
+
+- Choose walls-only or real backdrop base maps.
+- Select download, latency, jitter, loss, score, and SNR when available.
+- Add scale bar, heatmap, legend, page numbers, acceptance verdict, and site information.
+
+### How site photos enter the report
+
+When point photos are enabled in Signal Survey, each survey point can carry a reference photo. Turn on Attach site photos in the report builder to append them to the PDF.
+
+- Photos are optional and disabled by default.
+- The PDF appends a 3 × 3 photo grid, up to 9 photos per page.
+- Photo labels match survey point numbers for acceptance review.
+
+## Support
+
+Source: https://lidar-wifi-planner.almx.cc/support.html
+
+If you have trouble scanning floor plans, running a Wi-Fi site survey, using subscriptions, or exporting files, contact us here.
+
+### Common Support Topics
+
+- LiDAR / RoomPlan scanning, saved floor plans, and reloading plans.
+- Wi-Fi survey points, download speed, latency, jitter, packet loss, and heatmap results.
+- Advanced controller setup, including Aruba Instant controller connection.
+- PNG / SVG export, 3D preview, and floor plan management.
+- Subscriptions, purchase restoration, and floor plan limits.
+
+### When Reporting an Issue
+
+- Please include your iPhone or iPad model, iOS / iPadOS version, and app version.
+- Describe the screen and steps that led to the issue.
+- Tell us whether advanced controller testing was enabled, plus the controller brand and version.
+- Attach screenshots or error messages only if they are safe to share. Do not send controller passwords or sensitive credentials.
+
+### Important Limitation
+
+- iOS does not allow general apps to read Wi-Fi RSSI directly. Standard tests use real transport indicators such as download speed, latency, jitter, and packet loss. Advanced tests require a supported Wi-Fi controller configured and authorized by the user.

@@ -1,0 +1,66 @@
+# LiDAR WiFi Planner
+
+> LiDAR WiFi Planner is a Wi-Fi site survey app for iPhone, iPad and Mac, made for home users, network installers and IT teams. It scans a room with LiDAR to draw a floor plan, measures network quality at the spots where you stand, and turns the results into a heat map and a PDF report. It can also simulate access point positions before you install anything.
+
+Developer: ALMX. App Store: https://apps.apple.com/app/id6780439542. Contact: app-dev@almx.cc.
+
+## Key features
+
+- LiDAR floor plans: scan once, then reuse the plan for every survey.
+- Multi-point survey: download speed, latency, jitter, packet loss and a combined score from the same test.
+- Heat maps with adjustable pass and fail thresholds.
+- Simulation of several access points, mesh nodes or repeaters on 2.4, 5 and 6 GHz, in 2D and 3D.
+- Coverage advisor and before/after comparison.
+- A4 PDF inspection reports, CSV data, and floor plans as PNG, JPEG, TIFF, SVG or DXF.
+- Network tools: multi-host ping, MAC vendor lookup, subnet calculator and Bonjour discovery.
+
+## Measured results and predicted results
+
+The app keeps what it measures on site apart from what it calculates.
+
+| Result | Type | How it is made |
+| --- | --- | --- |
+| Floor plan | Measured | Scanned with the LiDAR sensor of an iPhone or iPad through Apple RoomPlan, then saved for reuse. |
+| Survey heat map | Measured, with estimates between points | You stand at a spot, tap it on the plan and run a test. Each point records download speed, latency, jitter and packet loss. From 3 points on, the app fills in the area between them. |
+| SNR and associated AP | Read from your controller | Available only with a supported Aruba controller that you are authorized to use. |
+| Simulation heat map and 3D view | Predicted | Calculated from the access points you place, free-space path loss and wall loss. The 3D view also includes reflections and same-channel contention. No on-site test is involved. |
+
+## Supported devices and requirements
+
+| Device | System | What you can do |
+| --- | --- | --- |
+| iPhone or iPad with LiDAR (iPhone Pro models from iPhone 12 Pro, iPad Pro from 2020) | iOS 17 or iPadOS 17, or later | Everything, including room scanning |
+| iPhone or iPad without LiDAR | iOS 17 or iPadOS 17, or later | Everything except room scanning. Use the sample plan, or restore plans from an iCloud backup. |
+| Mac | macOS 14 or later | Survey, simulation and reports. Plans scanned on iPhone or iPad arrive through iCloud backup and restore. |
+| Wi-Fi controller (optional) | Aruba Instant (Virtual Controller), or Aruba Mobility Controller with ArubaOS 8 | Read-only client and access point data, including SNR. The controller's REST API must be reachable. |
+
+## Limits to know about
+
+- iOS does not let apps read Wi-Fi signal strength (RSSI). Standard surveys use speed, latency, jitter and packet loss instead.
+- Results also depend on the internet line, the test server, network load and the device. Use them as planning guidance.
+- Simulated coverage is an estimate. Confirm it with a survey after installation.
+- The app is an independent product and is not affiliated with or endorsed by Aruba or HPE.
+
+## Pricing
+
+| Plan | Floor plans | Price (US App Store) |
+| --- | --- | --- |
+| Free | 1 | $0 |
+| 3 Floor Plans | Up to 3 | $1.99 per year |
+| 10 Floor Plans | Up to 10 | $9.99 per year |
+| Unlimited | Unlimited | $99.99 per year |
+
+Plans differ in how many floor plans you can manage. Prices vary by country; the App Store shows the current price.
+
+## Pages
+
+- [Home](https://lidar-wifi-planner.almx.cc/): what the app is, devices, limits, pricing and common questions
+- [Product guide](https://lidar-wifi-planner.almx.cc/product.html): the workflow step by step, from scanning to the report
+- [Support](https://lidar-wifi-planner.almx.cc/support.html): support topics and contact
+- [Privacy Policy](https://lidar-wifi-planner.almx.cc/privacy.html): what is stored on the device and what is sent
+- [Terms of Use](https://lidar-wifi-planner.almx.cc/terms.html)
+- [Full text of the site](https://lidar-wifi-planner.almx.cc/llms-full.txt): home page, guide and support in one Markdown file
+
+## Other languages
+
+[繁體中文](https://lidar-wifi-planner.almx.cc/zh-Hant/), [简体中文](https://lidar-wifi-planner.almx.cc/zh-Hans/), [日本語](https://lidar-wifi-planner.almx.cc/ja/), [한국어](https://lidar-wifi-planner.almx.cc/ko/), [Deutsch](https://lidar-wifi-planner.almx.cc/de/), [Français](https://lidar-wifi-planner.almx.cc/fr/), [Español](https://lidar-wifi-planner.almx.cc/es/), [Italiano](https://lidar-wifi-planner.almx.cc/it/), [Português (Brasil)](https://lidar-wifi-planner.almx.cc/pt-BR/)
