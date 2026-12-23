@@ -756,7 +756,7 @@ body.is-switching #content {
     --panel-strong: rgba(247, 253, 251, 0.94);
     --border: rgba(4, 95, 85, 0.18);
     --text: #10211f;
-    --muted: #4f6865;
+    --muted: #415956;
     --accent: #0c3f3a;
     --accent-2: #17695f;
     --on-accent: #ffffff;
@@ -901,7 +901,7 @@ html[data-theme="light"] {
   --panel-strong: rgba(247, 253, 251, 0.94);
   --border: rgba(4, 95, 85, 0.18);
   --text: #10211f;
-  --muted: #4f6865;
+  --muted: #415956;
   --accent: #0c3f3a;
   --accent-2: #17695f;
   --on-accent: #ffffff;
@@ -1444,4 +1444,47 @@ section.links {
     color: var(--muted);
     font-size: 12px;
   }
+}
+
+/* Light theme: a light panel keeps the title and introduction readable over the background picture */
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]) .hero {
+    padding: clamp(18px, 3vw, 28px);
+    background: rgba(250, 255, 253, 0.92);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-shadow: none;
+  }
+
+  html:not([data-theme="dark"]) .hero .summary {
+    color: #12332f;
+  }
+
+  html:not([data-theme="dark"]) .feature-pill {
+    background: rgba(250, 255, 253, 0.92);
+  }
+
+  html:not([data-theme="dark"]) .feature-pill span {
+    color: #35504c;
+  }
+}
+
+html[data-theme="light"] .hero {
+  padding: clamp(18px, 3vw, 28px);
+  background: rgba(250, 255, 253, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-shadow: none;
+}
+
+html[data-theme="light"] .hero .summary {
+  color: #12332f;
+}
+
+html[data-theme="light"] .feature-pill {
+  background: rgba(250, 255, 253, 0.92);
+}
+
+html[data-theme="light"] .feature-pill span {
+  color: #35504c;
 }
