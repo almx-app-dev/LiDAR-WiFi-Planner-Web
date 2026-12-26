@@ -1319,8 +1319,9 @@ html[data-theme="dark"] .footer {
   }
 }
 
-/* App Store links: header pill, hero button and footer link. Their labels are translated by store.js. */
-.navlinks a.store-pill {
+/* App Store links: header pill, hero button and footer link. ".topbar" keeps the pill's colours above the menu link
+   colours of a chosen light or dark theme (html[data-theme] .navlinks a). */
+.topbar .navlinks a.store-pill {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1333,7 +1334,7 @@ html[data-theme="dark"] .footer {
   white-space: nowrap;
 }
 
-.navlinks a.store-pill:hover {
+.topbar .navlinks a.store-pill:hover {
   color: var(--on-accent);
   text-decoration: none;
 }
@@ -1492,4 +1493,11 @@ html[data-theme="light"] .feature-pill {
 
 html[data-theme="light"] .feature-pill span {
   color: #35504c;
+}
+
+/* Keyboard focus on the filled buttons: a ring in the button colour, apart from the button. */
+.button:focus-visible,
+.topbar .navlinks a.store-pill:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
