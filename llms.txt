@@ -41,20 +41,13 @@ The app keeps what it measures on site apart from what it calculates.
 - Simulated coverage is an estimate. Confirm it with a survey after installation.
 - The app is an independent product and is not affiliated with or endorsed by Aruba or HPE.
 
-## Pricing
+## Subscriptions and Purchases
 
-| Plan | Floor plans | Price (US App Store) |
-| --- | --- | --- |
-| Free | 1 | $0 |
-| 3 Floor Plans | Up to 3 | $1.99 per year |
-| 10 Floor Plans | Up to 10 | $9.99 per year |
-| Unlimited | Unlimited | $99.99 per year |
-
-Plans differ in how many floor plans you can manage. Prices vary by country; the App Store shows the current price.
+Free to download; optional subscriptions are available in the App Store. Plans differ in how many floor plans you can manage.
 
 ## Pages
 
-- [Home](https://lidar-wifi-planner.almx.cc/): what the app is, devices, limits, pricing and common questions
+- [Home](https://lidar-wifi-planner.almx.cc/): what the app is, devices, limits, subscriptions and common questions
 - [Product guide](https://lidar-wifi-planner.almx.cc/product.html): the workflow step by step, from scanning to the report
 - [Support](https://lidar-wifi-planner.almx.cc/support.html): support topics and contact
 - [Privacy Policy](https://lidar-wifi-planner.almx.cc/privacy.html): what is stored on the device and what is sent

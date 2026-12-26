@@ -19,7 +19,7 @@ The HTML files, `sitemap.xml`, `robots.txt`, `llms.txt` and `llms-full.txt` are 
 
 ## Files
 
-- `index.html`: what the app does, supported devices, limits, pricing and questions
+- `index.html`: what the app does, supported devices, limits, subscriptions and questions
 - `product.html`: product guide with drawn interface examples
 - `support.html`, `privacy.html`, `terms.html`: support and legal pages
 - `site.js`: theme and language menus, forwarding of older addresses, and the Cloudflare Web Analytics loader (no cookies; skipped for Do Not Track, Global Privacy Control and local previews)
